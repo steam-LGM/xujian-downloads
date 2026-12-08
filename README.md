@@ -2,7 +2,8 @@
 
 序间把日历、任务、知识库、联系人和常用文档放在一处。本机办公可离线使用，首次打开无需注册。适合想先在自己电脑上整理工作资料的人试用。
 
-**[下载序间 0.1.0 · Windows x64 安装包](https://github.com/steam-LGM/xujian-downloads/releases/download/v0.1.0-preview.20261203/LocalOffice-0.1.0-Setup.exe)**  
+**[下载序间 0.1.0 · Windows x64 安装包](https://github.com/steam-LGM/xujian-downloads/releases/download/v0.1.0-preview.20261203/LocalOffice-0.1.0-Setup.exe)**
+
 2026 年 12 月 3 日构建，约 641 MiB。[发行记录与校验文件](https://github.com/steam-LGM/xujian-downloads/releases/tag/v0.1.0-preview.20261203) · [完整使用说明](https://github.com/steam-LGM/xujian-downloads/blob/main/user-guide.md) · [备份与恢复](https://github.com/steam-LGM/xujian-downloads/blob/main/backup-format.md)
 
 ## 安装与首次使用
